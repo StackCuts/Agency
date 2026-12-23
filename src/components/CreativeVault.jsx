@@ -113,6 +113,23 @@ export default function CreativeVault() {
     return () => window.removeEventListener('hashchange', handleHash);
   }, []);
 
+  // Close Inspect Strategy modal on Escape key & lock background scroll while open
+  useEffect(() => {
+    if (!selectedItem) return;
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setSelectedItem(null);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = prevOverflow || 'unset';
+    };
+  }, [selectedItem]);
+
   const handleScrollMobile = () => {
     if (mobileScrollRef.current) {
       const scrollLeft = mobileScrollRef.current.scrollLeft;
@@ -1461,7 +1478,9 @@ export default function CreativeVault() {
       {/* 4. Fullscreen Creative Inspection Modal / Lightbox                         */}
       {/* ========================================================================= */}
       {selectedItem && (
-        <div 
+        <div
+          role="dialog"
+          aria-modal="true"
           onClick={() => setSelectedItem(null)}
           className="fixed inset-0 z-50 bg-[#0F172A]/90 backdrop-blur-md flex items-center justify-center p-0 sm:p-5 md:p-6 animate-in fade-in duration-200"
         >
