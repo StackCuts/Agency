@@ -197,6 +197,33 @@ export default function PricingFAQ() {
           <p className="text-sm sm:text-base md:text-lg font-sans text-slate-600 leading-relaxed">
             Whether you need a targeted single-format test, a specific hook variation, or an end-to-end creative + Shopify CRO engine — every sprint is modular, milestone-scoped, and tailored to your catalog's exact velocity.
           </p>
+
+          {/* Sub-Headline Pricing Anchor (Dual-Mode: Direct vs Upwork) */}
+          <div className="pt-1 flex justify-center">
+            <div className="inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 px-4 py-1.5 rounded-full bg-white/95 border border-slate-200/90 shadow-2xs text-xs sm:text-[13px] font-sans text-slate-600">
+              {isUpworkSource ? (
+                <>
+                  <span className="font-mono font-bold text-[#0F172A]">
+                    Paid Pilot Tests &amp; Flat-Rate Milestones
+                  </span>
+                  <span className="text-slate-300" aria-hidden="true">•</span>
+                  <span>
+                    Scoped transparently to your job brief inside Upwork Workroom.
+                  </span>
+                </>
+              ) : (
+                <>
+                  <span className="font-mono font-bold text-[#0F172A]">
+                    Test Sprints from $125
+                  </span>
+                  <span className="text-slate-300" aria-hidden="true">•</span>
+                  <span>
+                    Full campaigns, Shopify PDPs &amp; retainers quoted transparently in chat.
+                  </span>
+                </>
+              )}
+            </div>
+          </div>
         </div>
 
         {/* ========================================================================= */}
@@ -513,14 +540,20 @@ export default function PricingFAQ() {
             {/* Action Trigger */}
             <div className="flex-shrink-0 w-full md:w-auto flex flex-col items-center gap-2">
               {isUpworkSource ? (
-                <div className="px-6 py-4 rounded-2xl bg-white/10 border border-white/20 text-center space-y-1">
-                  <div className="text-xs font-mono font-bold text-[#EAA779] uppercase tracking-wider">
-                    Upwork Contract Room
+                <a
+                  href="https://www.upwork.com/freelancers/~01347ce6c07ffaeebc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 hover:border-[#EAA779]/50 text-center space-y-1 transition-all group block cursor-pointer"
+                >
+                  <div className="text-xs font-mono font-bold text-[#EAA779] uppercase tracking-wider flex items-center justify-center gap-1.5">
+                    <span>Upwork Contract Room</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </div>
                   <div className="text-xs font-sans text-slate-200">
-                    Message Mayur on Upwork
+                    View Verified Profile &amp; Message Mayur
                   </div>
-                </div>
+                </a>
               ) : (
                 <button
                   type="button"

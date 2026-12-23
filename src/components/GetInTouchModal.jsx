@@ -182,10 +182,33 @@ export default function GetInTouchModal({ isOpen, onClose }) {
           </button>
         </form>
 
-        {/* Bottom Note */}
-        <p className="mt-3.5 text-center text-[10.5px] font-mono text-slate-400">
-          Mayur // StackCuts • Direct-Response DTC Creative Engine
-        </p>
+        {/* Verified Profiles + Bottom Note (Direct Mode Only) */}
+        <div className="mt-4 pt-3 border-t border-slate-100 flex flex-col items-center gap-2">
+          <div className="flex items-center justify-center gap-3 text-[11px] font-mono font-semibold text-slate-600">
+            <a
+              href="https://www.linkedin.com/in/mayur-ingle-sc"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 hover:text-[#3B82F6] transition-colors"
+            >
+              <span>LinkedIn</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
+            <span className="text-slate-300">•</span>
+            <a
+              href="https://www.upwork.com/freelancers/~01347ce6c07ffaeebc"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 hover:text-emerald-600 transition-colors"
+            >
+              <span>Upwork Profile</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
+          </div>
+          <p className="text-center text-[10.5px] font-mono text-slate-400">
+            Mayur // StackCuts • Direct-Response DTC Creative Engine
+          </p>
+        </div>
       </div>
     </div>,
     document.body

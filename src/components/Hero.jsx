@@ -97,7 +97,7 @@ export default function Hero() {
                   />
                 </svg>
               </span>
-              , AI UGC video ads, and Shopify PDPs that scale DTC brands past 7 figures.
+              , AI UGC video ads, and native Shopify PDPs engineered to lower CAC and convert cold traffic.
             </p>
 
             {/* 3. Action Buttons (Clean Pill Styling directly matching reference) */}

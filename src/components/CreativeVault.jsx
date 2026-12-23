@@ -1105,6 +1105,11 @@ export default function CreativeVault() {
                         )}
                       </button>
                     </div>
+
+                    {/* Transparent Staging Note */}
+                    <div className="pt-2 border-t border-slate-200/70 text-[10.5px] font-sans text-slate-500 leading-snug">
+                      Shopify Partner Dev Build — Password required on non-commercial staging stores. Click Copy to preview.
+                    </div>
                   </div>
                 </div>
 
@@ -1671,6 +1676,10 @@ export default function CreativeVault() {
                         )}
                       </button>
                     </div>
+
+                    <p className="text-[11px] font-sans text-slate-600 leading-snug px-0.5">
+                      Shopify Partner Dev Build — Password required on non-commercial staging stores. Click Copy to preview.
+                    </p>
 
                     <a
                       href={selectedItem.storeUrl}
